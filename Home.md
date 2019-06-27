@@ -9,3 +9,5 @@ Welcome to the resque-activejob-app wiki!
 [activejob-resque](http://bica.co/2015/01/20/active-job-resque/)
 
 [with-activejob](https://github.com/resque/resque/wiki/ActiveJob)
+
+[difference-between-DJ-Resque-Beanstalkd](https://stackoverflow.com/questions/4808351/delayed-jobs-vs-resque-vs-beanstalkd)
